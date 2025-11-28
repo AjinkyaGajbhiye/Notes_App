@@ -1,0 +1,81 @@
+body {
+  background: linear-gradient(45deg, #ff0000, #000000, #330000);
+  background-size: 400% 400%;
+  animation: bgMove 10s infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.main {
+  max-width: 960px;
+  margin: 0px auto;
+  padding: 0px 15px;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0px;
+}
+
+.title {
+  color: #fff;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.notes {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-gap: 1rem;
+  grid-template-columns: repeat(3, minmax(300px, 1fr));
+}
+
+
+@media screen and (max-width: 900px) {
+  .notes {
+    grid-template-columns: repeat(2, minmax(300px, 1fr));
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .notes {
+    grid-template-columns: repeat(1, minmax(300px, 1fr));
+  }
+}
+.notes-container {
+  margin-top: 20px;
+}
+
+.notes-container input {
+  padding: 8px;
+  width: 250px;
+  margin-right: 10px;
+}
+
+.notes-container button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.notes-container ul {
+  margin-top: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.notes-container li {
+  background: #f3f3f3;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 4px;
+}
